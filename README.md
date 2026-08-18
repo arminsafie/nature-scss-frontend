@@ -105,6 +105,3 @@ Compiled output is written to `assets/css/`.
 - Design/layout exercise based on the **Natours** project popularized in Jonas Schmedtmann's Advanced CSS & Sass course
 - Images and video sourced from [Pexels](https://www.pexels.com/)
 
-## License
-
-ISC (see `package.json`). Add a `LICENSE` file to make this explicit if you plan to share or reuse this code publicly.
