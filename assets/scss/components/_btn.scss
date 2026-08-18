@@ -1,0 +1,179 @@
+.btn{
+    &,
+    &:link,
+    &:visited{
+        text-transform: uppercase;
+        text-decoration: none;
+        display: inline-block;
+        position: relative;
+        transition: all .2s;
+        font-size: $default-fontsize;
+        //change for the <button>
+        border: none ;
+        cursor: pointer;
+    }
+    &:hover{
+        transform: translateY(-0.2rem);
+        box-shadow: $boxshadow-big;
+
+    }
+    &:active,
+    &:focus{
+        outline: none;
+        transform: translateY(-0.1rem);
+        box-shadow: $boxshadow-small;
+    }
+    &::after{
+        content: "";
+        display: inline-block;
+        height: 100%;
+        width: 100%;
+        border-radius: $rounded-pill;
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: -1;
+        transition: all .4s;
+    }
+    &:hover::after{
+        transform: scaleY(1.1) scaleX(1.2);
+        opacity: 0;
+    }
+    &--animated{
+        animation: moveInBtn 2s ease .75;
+        animation-fill-mode: backwards;
+        
+    }
+    &--black{
+        color: $color-white;
+        background-color: $color-headergradiant-1;
+        padding: $btn_padding;
+        border-radius: $rounded-pill;
+        &::after{
+            background-color: $color-headergradiant-1;
+        }
+    }
+    &--white{
+        color: $color-black;
+        background-color: $color-white;
+        padding: $btn_padding;
+        border-radius: $rounded-pill;
+        &::after{
+            background-color: $color-white;
+        }
+    }
+    &--orange{
+        color: $color-black;
+        background-color: $color-orange-2;
+        padding: $btn_padding;
+        border-radius: $rounded-pill;
+        &::after{
+            background-color: $color-orange-2;
+        }
+    }
+    &--green{
+        color: $color-white;
+        background-color: $color-green-gr-2;
+        padding: $btn_padding;
+        border-radius: $rounded-pill;
+        &::after{
+            background-color: $color-green-gr-2;
+        }
+    }
+    &--blue{
+        color: $color-white;
+        background-color: $color-headergradiant-3;
+        padding: $btn_padding;
+        border-radius: $rounded-pill;
+        &::after{
+            background-color: $color-headergradiant-3;
+        }
+    }
+    &--yellow{
+        color: $color-black;
+        background-color: $color-orange-1;
+        padding: $btn_padding;
+        border-radius: $rounded-pill;
+        &::after{
+            background-color: $color-orange-1;
+        }
+    }
+    &--red{
+        color: $color-white;
+        background-color: $color-red;
+        padding: $btn_padding;
+        border-radius: $rounded-pill;
+        &::after{
+            background-color: $color-red;
+        }
+    }
+    &--purple{
+        color: $color-white;
+        background-color: $color-bluegr-3;
+        padding: $btn_padding;
+        border-radius: $rounded-pill;
+        &::after{
+            background-color: $color-bluegr-3;
+        }
+    }
+}
+.btn-text{
+    &:link,
+    &:visited{
+        font-size:$default-fontsize;
+        display: inline-block;
+        text-decoration: none;
+        
+        padding: .3rem;
+        transition: all .3s;
+        &:hover{
+            box-shadow: 0 1rem 2rem rgba($color-black,.15);
+            transform: translateY(-0.17rem);
+        }
+        &:active{    
+            box-shadow: 0 .5rem 1rem rgba($color-black,.15);
+            transform: translateY(0);
+        }    
+        
+    }
+    &--blue{
+        color:$color-headergradiant-4 ;
+        border-bottom: 1px solid $color-headergradiant-4;
+        &:hover{
+            background-color: $color-headergradiant-4;
+            color: $color-white;
+        }
+    }
+    &--green{
+        color:$color-green-gr-2;
+        border-bottom: 1px solid $color-green-gr-2;
+        &:hover{
+            background-color: $color-green-gr-1;
+            color: $color-white;
+        }
+    }
+    &--yellow{
+        color:$color-orange-2 ;
+        border-bottom: 1px solid $color-orange-2;
+        &:hover{
+            background-color: $color-orange-1;
+            color: $color-black;
+        }
+    }
+    &--red{
+        color:$color-red ;
+        border-bottom: 1px solid $color-red;
+        &:hover{
+            background-color: $color-red-light;
+            color: $color-white;
+        }
+    }
+    &--purple{
+        color:$color-bluegr-2 ;
+        border-bottom: 1px solid $color-bluegr-2;
+        &:hover{
+            background-color: $color-bluegr-3;
+            color: $color-white;
+        }
+    }
+}

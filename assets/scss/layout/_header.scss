@@ -1,0 +1,33 @@
+.header{
+    height: 95vh;
+    @include respond(phone){
+        height: 70vh;
+        clip-path: polygon(0 0,100% 0,100% 73%,0 80%);
+    }
+    background-image: linear-gradient(to bottom right ,
+    $color-gr-green-1
+    ,$color-gr-green-2),
+    url(../img/pexels-johannes-plenio-1996042.jpg);
+    background-size:cover;
+    background-position: top;
+    clip-path: polygon(0 0,100% 0,100% 75vh,0 100%);
+    &__logo-box{
+        color: $color-black;
+        position: absolute;
+        top: 5rem;
+        left: 4rem;
+    }
+    &__text-box{
+        position: absolute;
+        text-align: center;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        @include respond(phone){
+            top: 30%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+        }
+        
+    }
+}

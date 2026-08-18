@@ -1,0 +1,70 @@
+.footer{
+    background-color: $color-gray-dark;
+    padding: 10rem 0;
+    font-size: 1.4rem;
+    @include respond(tab-port){
+        padding: 8rem 0;
+    }
+    &__logo-box{
+        display: block;
+        text-align: center;
+        margin-bottom: 8rem;
+    }
+    &__logo{
+        font-size: 8rem;
+        color: $color-bluegr-1;
+    }
+    &__nav{
+        border-top: .1rem solid $color-gray-sami;
+        padding-top: 2rem;
+        display: inline-block;
+        @include respond(tab-port){
+            width: 100%;
+            text-align: center;
+        }
+    }
+    &__list{
+        list-style: none ;
+        
+    }
+    &__item{
+        display: inline-block;
+        &:not(:last-child){
+            margin-right: 2rem;
+        }
+    }
+    &__link{
+        &:link,
+        &:visited{
+            text-decoration: none;
+            color: white ;
+            display: inline-block;
+            text-transform: uppercase;
+            padding: .3rem;
+            
+        }
+        &:hover,
+        &:active{
+            color: $color-bluegr-1;
+            box-shadow: 0  1rem 2rem rgba($color-black, .4 );
+            
+        }
+        &--ani{
+            transition: all .4s;
+        }
+        &--ani:hover{
+            transform: rotate(-5deg) scale(1.2);
+        }
+    }
+    &__copyright-text{
+        border-top: .1rem solid $color-gray-sami;
+        padding-top: 2rem;
+        width: 80%;
+        float: right;
+     
+        @include respond(tab-port){
+            width: 100%;
+            text-align: center;
+        }
+    }
+}

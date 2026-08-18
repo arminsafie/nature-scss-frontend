@@ -1,0 +1,25 @@
+
+
+.u-center-text{text-align: center;}
+.u-w-75{width: 80%;}
+.u-margin-b-big{
+    margin-bottom: 8rem;
+
+    @include respond(tab-port){
+        margin-bottom: 6rem;
+    }
+}
+.u-margin-b-medium{
+    margin-bottom: 4rem;
+    @include respond(tab-port){
+        margin-bottom: 2rem;
+    }
+
+}
+.u-margin-b-small{margin-bottom: 1.5rem;}
+.u-margin-t-big{
+    margin-top: 8rem;
+    @include respond(tab-port){
+        margin-top: 6rem;
+    }
+}

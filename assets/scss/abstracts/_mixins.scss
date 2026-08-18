@@ -1,0 +1,47 @@
+@mixin clearfix{
+    &::after{
+        content: "";
+        display: table;
+        clear: both;
+    }
+}
+@mixin center-h{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+//media management
+
+/* 
+
+0 - 600px phone
+
+600 - 900 tablets portrait 
+900 - 1200 tableat landscape
+[1200 - 1800]  noramal
+1800+ big desktop
+
+
+
+*/
+@mixin respos-phone{
+    @media(max-width:600px){@content}
+};
+
+@mixin respond($brake-point){
+    @if $brake-point == phone{
+        @media only screen and (max-width:37.5em){@content}
+    };
+    @if $brake-point == tab-port{
+        @media only screen and (max-width:56.25em){@content}
+    };
+    @if $brake-point == tab-land{
+        @media only screen and (max-width:75em){@content}
+    };
+    @if $brake-point == big-desk{
+        @media only screen and (min-width:112.5em){@content}
+    }
+
+}

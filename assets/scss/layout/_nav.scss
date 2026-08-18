@@ -1,0 +1,95 @@
+.nav{
+    &__checkbox{
+        display: none ;
+    }
+    &__btn{
+        background-color: $color-white;
+        height: 7rem;
+        width: 7rem;
+        border-radius: 50%;
+        position: fixed;
+        top: 6rem;
+        right: 6rem;
+        z-index: 2000;
+        box-shadow: 0 1rem 2rem rgba($color-black , .1);
+        @include respond(tab-port){
+            top: 3.5rem;
+            right: 3.5rem;
+        }
+    }
+    &__bg{
+        height: 6rem;
+        width: 6rem;
+        border-radius: 50%;
+        position: fixed;
+        top: 6.5rem;
+        right: 6.5rem;
+        z-index: 1000;
+        background-image: radial-gradient($color-bluegr-0,$color-bluegr-dark);
+        transition: transform .7s cubic-bezier(0.86 , 0 , 0.07,1);
+        @include respond(tab-port){
+            top: 3.7rem;
+            right: 3.7rem;
+        }
+    }
+    
+    &__navigation{
+        height: 100vh;
+        width: 0;
+        opacity: 0;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1500;
+        transition: all .7s cubic-bezier(0.86 , 0 , 0.07,1);
+    }
+    &__list{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        list-style: none;
+        text-align: center;
+        @include respond(phone){
+            top: 30%;
+            
+        }
+    }
+    &__item{
+        margin: 1.5rem;
+    }
+    &__link{
+        &:link,&:visited{
+            display: inline-block;
+            font-size:$nav-fontsize ;
+            font-weight: 300;
+            color: $color-white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            text-transform: uppercase;
+            background-image: linear-gradient(120deg,transparent 0%,transparent 50%,$color-white 50%);
+            background-size: 230%;
+            transition: all .4s;
+        }
+        &:hover
+        ,&:active{
+            background-position: 100%;
+            color: $color-bluegr-1 ;
+            transform: translateX(1rem);
+        }
+    }
+    //functionality
+    &__checkbox:checked ~ &__bg{
+        transform: scale(80);
+    }
+    &__checkbox:checked ~ &__navigation{
+        width: 100%;
+        opacity: 1;
+    }
+    
+    &__icon--2{
+        margin-top: 1rem;
+        margin-left: 1rem;
+        font-size: 5rem;
+    }
+}

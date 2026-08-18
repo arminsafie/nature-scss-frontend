@@ -1,0 +1,295 @@
+.tours__par
+{
+    @include respond(tab-port){
+        
+        display: flex;
+        justify-content: center;
+    }
+   
+}
+
+.card{
+    // functionality
+    perspective: 150rem;
+    -moz-perspective: 150rem;
+    position: relative;
+    height: 50rem;
+    @include respond(tab-port){
+        width: 75%;
+    }
+    &__side{
+        
+        transition: all .9s ease;
+        height: inherit ;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        backface-visibility: hidden;
+        border-radius: .5rem;
+        overflow: hidden;
+        box-shadow: 0 1.5rem 4rem rgba($color-black, .15);
+        &--front{
+            background-color: $color-white;
+        }
+        &--back{
+            
+            transform: rotateY(180deg);
+            &--yellow{
+                background-image: linear-gradient(to bottom right,$color-orange-1,$color-orange-2);
+            }
+            &--blue{
+                background-image: linear-gradient(to bottom right,$color-bluegr-1,$color-bluegr-2);
+            }
+            &--green{
+                background-image: linear-gradient(to bottom right,$color-green-gr-1,$color-green-gr-2);
+            }
+        }
+    }
+    &:hover &__side--front{
+        transform: rotateY(-180deg);
+    }
+    &:hover &__side--back{
+        transform: rotateY(0);
+    }
+    //frontsidestyle
+    &__pic{
+        background-size: cover;
+        height: 23rem;
+        background-blend-mode:screen;
+        clip-path: polygon(0 0 ,100% 0,100% 85%,0 100%);
+        &--1{
+            background-image: linear-gradient(to right bottom ,rgba($color-orange-1,.2),rgba($color-orange-2,.3)), url(../img/pexels-johannes-plenio-1996042.jpg);
+        }
+        &--2{
+            background-image: linear-gradient(to right bottom ,rgba($color-bluegr-1,.2),rgba($color-bluegr-2,.3)), url(../img/pexels-bri-schneiter-346529.jpg);
+        }
+        &--3{
+            background-image: linear-gradient(to right bottom ,rgba($color-orange-1,.2),rgba($color-orange-2,.3)), url(../img/pexels-photograph-3961942.jpg);
+        } 
+    }
+    &__heading{
+        font-size: 2rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: .9rem;
+        color: $color-white;
+        position: absolute;
+        right: 2rem;
+        top: 11rem;
+        text-align: right;
+    }
+    &__details{
+        padding: 2rem;
+        ul{
+            list-style: none;
+            width: 80%;
+            margin: 0 auto;
+            li{
+                text-align: center;
+                font-size: 1.5rem;
+                padding: 1rem;
+                &:not(:last-child){
+                    border-bottom: .1rem solid $color-gray-sami;
+                }
+            }
+        }
+    }
+    .btn_risponsiv{
+        @include respond(tab-port){
+            font-size: 1rem;
+        }
+    }
+    //backside styles
+    &__cta{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    &__price-box{
+        text-align: center;
+        margin-bottom: 8rem;
+        color: white;
+    }   
+    &__price-only{
+        font-size: $default-fontsize;
+        text-transform: uppercase;
+    }
+    &__price-value{
+        font-size: 6rem;
+        font-weight: 100;
+    }
+    // functionality
+    perspective: 150rem;
+    -moz-perspective: 150rem;
+    position: relative;
+    height: 50rem;
+    @include respond(tab-port){
+        width: 75%;
+    }
+    &__side{
+        
+        transition: all .9s ease;
+        height: inherit ;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        backface-visibility: hidden;
+        border-radius: .5rem;
+        overflow: hidden;
+        box-shadow: 0 1.5rem 4rem rgba($color-black, .15);
+        &--front{
+            background-color: $color-white;
+        }
+        &--back{   
+            transform: rotateY(180deg);
+            &--yellow{
+                background-image: linear-gradient(to bottom right,$color-orange-1,$color-orange-2);
+            }
+            &--blue{
+                background-image: linear-gradient(to bottom right,$color-bluegr-1,$color-bluegr-2);
+            }
+            &--green{
+                background-image: linear-gradient(to bottom right,$color-green-gr-1,$color-green-gr-2);
+            }
+        }
+    }
+    &:hover &__side--front{
+        transform: rotateY(-180deg);
+    }
+    &:hover &__side--back{
+        transform: rotateY(0);
+    }
+    //frontsidestyle
+    &__pic{
+        background-size: cover;
+        height: 23rem;
+        background-blend-mode:screen;
+        clip-path: polygon(0 0 ,100% 0,100% 85%,0 100%);
+        &--1{
+
+            background-image: linear-gradient(to right bottom ,rgba($color-orange-1,.2),rgba($color-orange-2,.3)), url(../img/pexels-johannes-plenio-1996042.jpg);
+        }
+        &--2{
+
+            background-image: linear-gradient(to right bottom ,rgba($color-bluegr-1,.2),rgba($color-bluegr-2,.3)), url(../img/pexels-bri-schneiter-346529.jpg);
+        }
+        &--3{
+
+            background-image: linear-gradient(to right bottom ,rgba($color-orange-1,.2),rgba($color-orange-2,.3)), url(../img/pexels-photograph-3961942.jpg);
+        }
+    }
+    &__heading{
+        font-size: 2rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: .9rem;
+        color: $color-white;
+        position: absolute;
+        right: 2rem;
+        top: 11rem;
+        text-align: right;
+
+    }
+    &__details{
+        padding: 2rem;
+        ul{
+            list-style: none;
+            width: 80%;
+            margin: 0 auto;
+            li{
+                text-align: center;
+                font-size: 1.5rem;
+                padding: 1rem;
+                &:not(:last-child){
+                    border-bottom: .1rem solid $color-gray-sami;
+                }
+            }
+        }
+    }
+    .btn_risponsiv{
+        @include respond(tab-port){
+            font-size: 1rem;
+        }
+    }
+    //backside styles
+    &__cta{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    &__price-box{
+        text-align: center;
+        margin-bottom: 8rem;
+        color: white;
+    }   
+    &__price-only{
+        font-size: $default-fontsize;
+        text-transform: uppercase;
+    }
+    &__price-value{
+        font-size: 6rem;
+        font-weight: 100;
+    }
+    //responsive styles
+    @media only screen and (max-width:56.25em),
+        only screen and (hover:none){
+        
+        height: auto;
+        @include respond(tab-port){
+            width: 75%;
+        }
+        &__side{
+            height: inherit ;
+            position: relative;         
+            border-radius: .5rem;
+
+            &--back{
+                
+                transform: rotateY(0deg);
+                
+            }
+        }
+        &:hover &__side--front{
+            transform: rotateY(0deg);
+        }
+        &__side--back{
+            clip-path: polygon(0 10% ,100% 0,100% 100%,0 100%);
+            margin-top: -4rem;
+        }
+        //backside styles
+        &__cta{
+            position: relative;
+            top: 0;
+            left: 0;
+            transform: translate(0);
+            width: 100%;
+            
+        }
+        &__details{
+            margin-top: -3rem;
+        }
+        &__price-box{
+            text-align: center;
+            margin-top: 5rem;
+            margin-bottom: 3rem;
+            color: white;
+
+        }   
+        &__price-only{
+            font-size: $default-fontsize;
+            text-transform: uppercase;
+        }
+        &__price-value{
+            font-size: 6rem;
+            font-weight: 100;
+        }
+    }
+}  
+
+
+
+    

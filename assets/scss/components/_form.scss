@@ -1,0 +1,88 @@
+.form{
+    &__group:not(:last-child){
+        margin-bottom: 2rem;
+    }
+    &__input{
+        font-size: $default-fontsize;
+        font-family: inherit;
+        color: inherit;
+        padding: 1.5rem 2rem;
+        border-radius: .2rem;
+        background-color: rgba($color-gray-sami,.7);
+        border: none;
+        border-bottom: .3rem solid transparent;
+        width: 90%;
+        display: block;
+        transition: all .4s;
+        &:focus{
+            outline: none;
+            box-shadow: $boxshadow-big;
+            border-bottom: .3rem solid $color-green-gr-2;
+        }
+        &:focus:invalid{
+            border-bottom: .3rem solid $color-red;
+        }
+        &::-webkit-input-placeholder{
+            color: $color-gr-green-1;
+        }
+    }
+    &__lable{
+        font-size: 1.2rem;
+        font-weight: 700;
+        margin-left: 2rem;
+        margin-top: .7rem;
+        display: block;
+        transition: all .3s;
+    }
+    &__input:placeholder-shown + &__lable{
+        opacity: 0 ;
+        visibility: hidden;
+        transform: translateY(-4rem);
+    }
+    &__radio-group{
+        width: 49%;
+        display: inline-block;
+        @include respond(tab-port)
+        {
+            width: 100%;
+            margin-bottom: 2rem;
+        }
+    }
+    &__radio-lable{
+        font-size: $default-fontsize;
+        cursor: pointer ;
+        position: relative;
+        padding-left: 3rem;
+    }
+    &__radio-btn{
+        height: 2rem;
+        width: 2rem;
+        border: .4rem solid $color-bluegr-1;
+        border-radius: 50%;
+        display: block ;
+        position: absolute;
+        left: 0;
+        top: -.1rem;
+        &::after{
+            content: "";
+            display: block;
+            height: .8rem;
+            width: .8rem;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50% , -50%);
+            background-color:$color-bluegr-1 ;
+            opacity: 0;
+            transition: opacity .2s;
+        }
+        
+    }
+    &__radio-input{
+        opacity: 0;
+    }
+    &__radio-input:checked ~ &__radio-lable &__radio-btn::after{
+        opacity: 1;
+    }
+}

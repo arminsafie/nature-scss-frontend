@@ -1,0 +1,27 @@
+@import "./abstracts/functions";
+@import "./abstracts/variables";
+@import "./abstracts/mixins";
+
+
+@import "./base/base";
+@import "./base/animation";
+@import "./base/typography";
+@import "./base/utilitese";
+@import "../scss/components/btn";
+@import "../scss/components/card";
+@import "./components/bg-video";
+
+@import "./components/composition";
+@import "./components/feature-box";
+@import "./components/story";
+@import "./components/popup";
+
+@import "../scss/layout/header";
+@import "./layout/grid";
+@import "./layout/nav";
+@import "../scss/components/form";
+@import"./layout/footer";
+@import "./pages/_home.scss";
+
+
+

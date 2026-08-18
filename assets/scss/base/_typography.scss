@@ -1,0 +1,125 @@
+
+body 
+{
+    font-family: 'Nova Square', sans-serif;
+    font-weight: 500;
+    font-size: $default-fontsize;
+    line-height: 1.7;
+    color: $color-gray;
+   
+
+}
+.heading_primery{
+    color: $color-white;
+    text-transform: uppercase;
+    backface-visibility: hidden;
+    margin-bottom:10rem;
+    &--main{
+        display: block;
+        font-size: $heading-primery-fontsize;
+        font-weight: 500;
+        letter-spacing: 3.5rem;
+        animation: moveInLeft 3s ease-in;
+        @include respond(phone){
+            letter-spacing: 2rem;
+            
+        }
+    }
+    &--sub{
+        display:block;
+        font-size: $heading-primery--sub-fontsize;
+        font-weight: 400;
+        letter-spacing: 1.5rem;
+        animation: moveInRight 3s ease-in;
+        @include respond(phone){
+            letter-spacing: .5rem;
+        }
+    }
+
+}
+
+.heading-secendery{
+    font-size: $heading-secendery-fontsize;
+    text-transform: uppercase;
+    font-weight: 900;
+    display: inline-block;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    letter-spacing: .2rem;
+    transition: all .2s;
+    &--blue{
+        background-image: linear-gradient(to right ,
+        $color-headergradiant-3,
+        $color-headergradiant-4
+        );
+    }
+    @include respond(tab-port){
+        font-size:3rem;
+    }
+    @include respond(phone){
+        font-size:2.5rem;
+    }
+    &--green{
+        background-image: linear-gradient(to right ,
+        $color-green-gr-1
+        ,
+        $color-green-gr-2
+        );
+    }
+    &--yellow{
+        background-image: linear-gradient(to right ,
+        $color-orange-1,
+        $color-orange-2
+        );
+    }
+    &--gray{
+        background-image: linear-gradient(to right ,
+        $color-gr-green-1,
+        $color-gr-green-2
+        );
+    }
+    &--red{
+        background-image: linear-gradient(to right ,
+        $color-red-light,
+        $color-red
+        );
+    }
+    &--purple{
+        background-image: linear-gradient(to right ,
+        $color-bluegr-2,
+        $color-bluegr-3
+        );
+    }
+    &:hover{
+        transform: skewY(2deg) skewX(-10deg) scale(1.1);
+        text-shadow:$textshadow-big ;
+    }
+
+}
+.heading-tertiary{
+    font-size: $default-fontsize;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.paragraph{
+    font-size: $default-fontsize;
+    transition: all .5s;
+    &:not(:last-child){
+        margin-bottom: 3rem;
+    }
+    &__animated{
+        &--1:hover{
+            transform: scale(1.04);
+        }
+        &--2:hover{
+            transform: skewX(-2deg) skewY(-2deg);
+        }
+        &--3:hover{
+            transform: rotate(-8deg) skewX(8deg) ;
+        }
+        
+
+    }
+    
+}

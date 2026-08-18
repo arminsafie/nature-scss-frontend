@@ -1,0 +1,59 @@
+
+//colors
+$color-gray: #777;
+$color-gray-sami: #eee;
+$color-white: #fff;
+$color-headergradiant-1:rgba(34, 33, 33, 0.8);
+$color-headergradiant-2:rgba(165, 164, 164, 0.8);
+$color-headergradiant-3:rgba(98, 203, 235, 0.875);
+$color-headergradiant-4:rgba(13, 151, 205, 0.875);
+$color-black:rgba(0, 0, 0, 0.948);
+$color-gray-dark:rgba(30, 29, 29, 0.948);
+$color-gray-light-1:#f7f7f7;
+$color-gr-green-1:rgba(134, 147, 134, 0.294);
+$color-gr-green-2:rgba(91, 103, 91, 0.294);
+$color-orange-1:rgb(255, 221, 0);
+$color-orange-2:rgb(255, 166, 0);
+$color-bluegr-0:#67aced;
+$color-bluegr-dark:#0d579c;
+$color-bluegr-1:#2998ff;
+$color-bluegr-2:#7165df;
+$color-bluegr-3:#5643fa;
+$color-green-gr-1:#67f15b;
+$color-green-gr-2:#15c833;
+$color-green-gr-3:#0b821f;
+$color-green-gr-4:#127422;
+$color-red:#e01912;
+$color-red-light:#ee4d48;
+$color-light-blue:lightblue;
+
+//btn padding
+
+$btn_padding:1.5rem 4rem;
+
+//fontsixe 
+$default-fontsize:1.6rem;
+$heading-primery-fontsize:8rem;
+$heading-primery--sub-fontsize:2rem;
+$heading-secendery-fontsize: 3.5rem;
+$nav-fontsize:3rem;
+//boxshadows
+$boxshadow-super-1:0 1.5rem 4rem rgba($color-black,.4);
+$boxshadow-super-2:0 2.5rem 4rem rgba($color-black,.5);
+$boxshadow-super-3:0 1.5rem 4rem rgba($color-black,.5);
+$boxshadow-card:0 1.5rem 4rem rgba($color-black, .15);
+$boxshadow-big: 0 .5rem 2em $color-black;
+$boxshadow-medium: 0 .5rem 1.5em $color-black;
+$boxshadow-small:0 .5rem 1rem $color-black;
+//text-shadows
+$textshadow-big:.3rem 1rem 2rem rgba(0, 0, 0, 0.704);
+$textshadow-medium:.3rem 1rem 1.5rem rgba(0, 0, 0, 0.704);
+$textshadow-small:.3rem 1rem 1rem rgba(0, 0, 0, 0.704);
+
+//borderradius
+$rounded-pill: 3rem;
+$card-rounded:.5rem;
+// GRID
+$grid-width:114rem;
+$gadder-vertical:6rem;
+$gadder-horizontal:6rem;

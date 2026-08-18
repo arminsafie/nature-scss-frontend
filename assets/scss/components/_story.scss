@@ -1,0 +1,62 @@
+.story{
+    width: 75%;
+    margin: 0 auto;
+    box-shadow: 0 3rem 6rem rgba($color-black,.1);
+    background-color: rgba($color-white,.6);
+    border-radius: .3rem;
+    padding: 6rem;
+    padding-left: 9rem;
+    transform: skewX(-14deg);
+    @include respond(tab-port){
+        width: 100%;
+        padding: 5rem;
+        transform: skewX(0deg);
+    }
+    &__shape{
+        width: 15rem;
+        height: 15rem;
+        float: left;
+        -webkit-shape-outside:circle(50% at 50% 50%);
+        shape-outside: circle(50% at 50% 50%);
+        clip-path: circle(49% at 50% 50%) ;
+        transform: translateX(-3rem) skewX(14deg);
+        position: relative;
+        @include respond(tab-port){
+            transform: translateX(-3rem) skewX(0deg);
+        }
+    }
+    &__img{
+       width: 100%; 
+       transform: scale(1.09);
+       backface-visibility: hidden;
+       transition: all .4s;
+    }
+    &__text{
+        transform: skewX(14deg);
+        @include respond(tab-port){
+            transform: skewX(0deg);
+        }
+    }
+    &__caption{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50% ,20%) ;
+        color: $color-white;
+        text-transform: uppercase;
+        font-size: $default-fontsize;
+        text-align: center;
+        opacity: 0;
+        transition: all .4s;
+        
+    }
+    &:hover &__caption{
+        opacity: 1;
+        transform: translate(-50% ,-50%);
+    }
+    &:hover &__img{
+        transform: scale(.99);
+        filter: blur(.3rem) brightness(88%);
+    }
+
+}
